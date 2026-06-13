@@ -173,7 +173,7 @@ function ConfettiShower({ active }) {
 }
 
 // ─── VARSHINY NAME — animated letter-by-letter ────────────────────────────────
-const NAME = "Karthik";
+const NAME = "Karthi";
 const LETTER_COLORS = [P.rose, P.peach, P.gold, P.mint, P.lavBlue, P.sky, P.rose, P.peach];
 
 function AnimatedName({ visible }) {
