@@ -872,7 +872,7 @@ export default function FinalMessage({ onReplay }) {
                 animation:"titleBounce 3s ease-in-out infinite",
                 letterSpacing:"0.04em",
               }}>
-                🎁 Karthik's Sports Universe!
+                🎁 Karthi's Sports Universe!
               </h1>
               <p style={{
                 fontFamily:"'Nunito', sans-serif",
